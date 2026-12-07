@@ -1,0 +1,295 @@
+{
+  "uk": {
+    "graph": {
+      "nodes": 101,
+      "edges": 328,
+      "edges_by_relation": {
+        "targets": 38,
+        "addresses": 38,
+        "contains": 2,
+        "assesses": 38,
+        "has_requirement": 21,
+        "requires": 191
+      }
+    },
+    "findings": {
+      "duties": 21,
+      "ksbs": 38,
+      "ksbs_by_kind": {
+        "knowledge": 12,
+        "skill": 17,
+        "behaviour": 9
+      },
+      "methods": {
+        "UK.M1": 14,
+        "UK.M2": 24
+      },
+      "ksbs_assessed_by_exactly_one_method": 38,
+      "ksbs_required_by_no_duty": [],
+      "targeted_not_assessed": [],
+      "required_not_assessed": [],
+      "behaviours_assessed": {
+        "UK.M1": [
+          "UK.B2",
+          "UK.B3"
+        ],
+        "UK.M2": [
+          "UK.B1",
+          "UK.B4",
+          "UK.B5",
+          "UK.B6",
+          "UK.B7",
+          "UK.B8",
+          "UK.B9"
+        ]
+      },
+      "duties_needing_both_methods": 20,
+      "duties_unmet_if_method_fails": {
+        "UK.M1": 20,
+        "UK.M2": 21
+      },
+      "duties_needing_only": {
+        "UK.M1": [],
+        "UK.M2": [
+          "UK.D12"
+        ]
+      },
+      "plan_v1_1_wording_differs_from_standard_v1_2": [
+        "UK.B4",
+        "UK.B8",
+        "UK.K1",
+        "UK.K11",
+        "UK.K3",
+        "UK.K7",
+        "UK.K9",
+        "UK.S12",
+        "UK.S7"
+      ]
+    },
+    "attempt_rules": {
+      "histories": 396,
+      "variants": {
+        "profile, both rules recorded": {
+          "pass_fail_agree": 396,
+          "pass_fail_and_grade_agree": 396,
+          "examples_of_disagreement": []
+        },
+        "profile, no window revocation": {
+          "pass_fail_agree": 372,
+          "pass_fail_and_grade_agree": 360,
+          "examples_of_disagreement": [
+            {
+              "m1": "P",
+              "m2": "FP",
+              "offset": 0,
+              "delay": 210,
+              "official": [
+                "not passed",
+                null
+              ],
+              "model": [
+                "pass",
+                "Pass"
+              ]
+            },
+            {
+              "m1": "P",
+              "m2": "FP",
+              "offset": 30,
+              "delay": 210,
+              "official": [
+                "not passed",
+                null
+              ],
+              "model": [
+                "pass",
+                "Pass"
+              ]
+            },
+            {
+              "m1": "P",
+              "m2": "FP",
+              "offset": 60,
+              "delay": 210,
+              "official": [
+                "not passed",
+                null
+              ],
+              "model": [
+                "pass",
+                "Pass"
+              ]
+            }
+          ]
+        },
+        "profile, no input rule": {
+          "pass_fail_agree": 396,
+          "pass_fail_and_grade_agree": 300,
+          "examples_of_disagreement": [
+            {
+              "m1": "P",
+              "m2": "PD (not offered)",
+              "offset": 0,
+              "delay": 30,
+              "official": [
+                "pass",
+                "Pass"
+              ],
+              "model": [
+                "pass",
+                "Merit"
+              ]
+            },
+            {
+              "m1": "P",
+              "m2": "PD (not offered)",
+              "offset": 0,
+              "delay": 60,
+              "official": [
+                "pass",
+                "Pass"
+              ],
+              "model": [
+                "pass",
+                "Merit"
+              ]
+            },
+            {
+              "m1": "P",
+              "m2": "PD (not offered)",
+              "offset": 0,
+              "delay": 120,
+              "official": [
+                "pass",
+                "Pass"
+              ],
+              "model": [
+                "pass",
+                "Merit"
+              ]
+            }
+          ]
+        },
+        "profile, neither": {
+          "pass_fail_agree": 372,
+          "pass_fail_and_grade_agree": 276,
+          "examples_of_disagreement": [
+            {
+              "m1": "P",
+              "m2": "FP",
+              "offset": 0,
+              "delay": 210,
+              "official": [
+                "not passed",
+                null
+              ],
+              "model": [
+                "pass",
+                "Pass"
+              ]
+            },
+            {
+              "m1": "P",
+              "m2": "FP",
+              "offset": 30,
+              "delay": 210,
+              "official": [
+                "not passed",
+                null
+              ],
+              "model": [
+                "pass",
+                "Pass"
+              ]
+            },
+            {
+              "m1": "P",
+              "m2": "FP",
+              "offset": 60,
+              "delay": 210,
+              "official": [
+                "not passed",
+                null
+              ],
+              "model": [
+                "pass",
+                "Pass"
+              ]
+            }
+          ]
+        },
+        "best attempt, both rules recorded": {
+          "pass_fail_agree": 396,
+          "pass_fail_and_grade_agree": 396,
+          "examples_of_disagreement": []
+        },
+        "average if improved, both rules recorded": {
+          "pass_fail_agree": 315,
+          "pass_fail_and_grade_agree": 252,
+          "examples_of_disagreement": [
+            {
+              "m1": "P",
+              "m2": "FP",
+              "offset": 0,
+              "delay": 30,
+              "official": [
+                "pass",
+                "Pass"
+              ],
+              "model": [
+                "not passed",
+                null
+              ]
+            },
+            {
+              "m1": "P",
+              "m2": "FP",
+              "offset": 0,
+              "delay": 60,
+              "official": [
+                "pass",
+                "Pass"
+              ],
+              "model": [
+                "not passed",
+                null
+              ]
+            },
+            {
+              "m1": "P",
+              "m2": "FP",
+              "offset": 0,
+              "delay": 120,
+              "official": [
+                "pass",
+                "Pass"
+              ],
+              "model": [
+                "not passed",
+                null
+              ]
+            }
+          ]
+        }
+      },
+      "overall_grade_table": {
+        "coding": {
+          "F": 0.0,
+          "P": 0.5,
+          "D": 1.0
+        },
+        "overall_coding": {
+          "Fail": 0.0,
+          "Pass": 0.5,
+          "Merit": 0.75,
+          "Distinction": 1.0
+        },
+        "always_between_method_grades": true,
+        "equal_weight_mean_passes_but_official_fails": [
+          "D+F",
+          "F+D"
+        ]
+      }
+    }
+  }
+}

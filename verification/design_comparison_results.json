@@ -1,0 +1,108 @@
+{
+  "seed": 7,
+  "iterations": 1000,
+  "skills_queried": [
+    "s",
+    "k",
+    "d"
+  ],
+  "violations": {
+    "profile": {
+      "R1_snapshot": 0,
+      "R2_replay": 0,
+      "R3_revocation": 0,
+      "R4_one_revision": 0,
+      "R5_admissible": 0,
+      "R6_missing": 0
+    },
+    "gradebook": {
+      "R1_snapshot": 197,
+      "R2_replay": 0,
+      "R3_revocation": 12,
+      "R4_one_revision": 0,
+      "R5_admissible": 0,
+      "R6_missing": 0
+    },
+    "event_log": {
+      "R1_snapshot": 0,
+      "R2_replay": 35,
+      "R3_revocation": 107,
+      "R4_one_revision": 228,
+      "R5_admissible": 0,
+      "R6_missing": 0
+    },
+    "course_proxy": {
+      "R1_snapshot": 423,
+      "R2_replay": 0,
+      "R3_revocation": 35,
+      "R4_one_revision": 0,
+      "R5_admissible": 630,
+      "R6_missing": 0
+    },
+    "zero_fill": {
+      "R1_snapshot": 0,
+      "R2_replay": 0,
+      "R3_revocation": 0,
+      "R4_one_revision": 0,
+      "R5_admissible": 0,
+      "R6_missing": 498
+    }
+  },
+  "violation_share": {
+    "profile": {
+      "R1_snapshot": 0.0,
+      "R2_replay": 0.0,
+      "R3_revocation": 0.0,
+      "R4_one_revision": 0.0,
+      "R5_admissible": 0.0,
+      "R6_missing": 0.0
+    },
+    "gradebook": {
+      "R1_snapshot": 0.197,
+      "R2_replay": 0.0,
+      "R3_revocation": 0.012,
+      "R4_one_revision": 0.0,
+      "R5_admissible": 0.0,
+      "R6_missing": 0.0
+    },
+    "event_log": {
+      "R1_snapshot": 0.0,
+      "R2_replay": 0.035,
+      "R3_revocation": 0.107,
+      "R4_one_revision": 0.228,
+      "R5_admissible": 0.0,
+      "R6_missing": 0.0
+    },
+    "course_proxy": {
+      "R1_snapshot": 0.423,
+      "R2_replay": 0.0,
+      "R3_revocation": 0.035,
+      "R4_one_revision": 0.0,
+      "R5_admissible": 0.63,
+      "R6_missing": 0.0
+    },
+    "zero_fill": {
+      "R1_snapshot": 0.0,
+      "R2_replay": 0.0,
+      "R3_revocation": 0.0,
+      "R4_one_revision": 0.0,
+      "R5_admissible": 0.0,
+      "R6_missing": 0.498
+    }
+  },
+  "decision_drift": {
+    "profile": 0,
+    "gradebook": 120,
+    "event_log": 0,
+    "course_proxy": 204,
+    "zero_fill": 0
+  },
+  "decision_drift_share": {
+    "profile": 0.0,
+    "gradebook": 0.12,
+    "event_log": 0.0,
+    "course_proxy": 0.204,
+    "zero_fill": 0.0
+  },
+  "note": "Profile satisfies all requirements by construction (control row)."
+}

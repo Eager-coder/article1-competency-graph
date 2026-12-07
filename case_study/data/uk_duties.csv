@@ -1,0 +1,22 @@
+duty,text,ksbs
+UK.D1,Take and interpret given software development requirements to estimate effort to deliver the work product to enable accurate costs to be established.,K1;K2;K3;K6;K7;S7;S11;S17;B1;B2;B8
+UK.D2,Break software development activities down into logical units of work to enable sequencing and ensure the best possible structuring of activities to deliver a high quality product right first time.,K1;K3;K6;K7;K9;S1;S7;S8;S16;S17;B1;B2
+UK.D3,Report progress accurately throughout the development life-cycle stages to ensure adequate audit trails of key worksteps such that the organisation can demonstrate how the product has been created for quality and commercial purposes.,K1;K2;K3;K4;K6;K8;S15;B4
+UK.D4,Identify and report any impediments to software development activities and propose practical solutions.,K7;K10;S7;S9;B1;B5;B6;B7;B8
+UK.D5,"Convert customer requirements into technical requirements, both functional and non-functional to ensure that customers' expectations are accurately reflected in the software products developed.",K1;K2;K3;S2;S9;S11;S12;S14;S17;B1;B2;B3;B4;B6;B7;B8
+UK.D6,"Identify and select the most appropriate technical solution, taking into consideration coding best practice and appropriate quality standards.",K7;K9;K10;K11;S1;S8;S9;S11;S12;S16;S17;B5;B6;B8;B9
+UK.D7,Communicate software development solutions to a range of internal or external stakeholders to ensure clear understanding of requirements and how they have been met or adjusted.,K1;K2;K3;K4;K6;S15;B1;B4;B6;B7
+UK.D8,Consider security implications of proposed design to ensure that security considerations are built in from inception and throughout the development process.,K7;K8;K11;S1;S2;S3;S8;S11;S17;B5;B8
+UK.D9,Write logical and maintainable software solutions to meet the design and organisational coding standards (Software Development Lifecycle -Implementation and Build phase).,K9;K11;S1;S2;S3;S8;S10;S11;S12;S16;B2;B3
+UK.D10,Apply security best practice to the software solution throughout the software development life-cycle.,K7;K8;S8;S11;S12;B5
+UK.D11,Create and maintain appropriate project documentation to explain the development process and resources used.,K1;K3;K5;K8;S9;B2;B3
+UK.D12,Apply appropriate recovery techniques to ensure the software solution being developed is not lost (Software Development Lifecycle -Implementation and Build phase).,K7;B1;B9
+UK.D13,Implement appropriate change control to ensure that software development changes may be tracked and quality risks managed.,K1;K2;K3;K5;K6;K8;B2
+UK.D14,"Undertake unit testing of solutions, with appropriate levels of test code coverage, to identify and, where necessary, resolve issues (Software Development Lifecycle -Implementation and Build phase).",K9;K11;K12;S4;S5;S6;S7;S13;B6
+UK.D15,Perfom testing of the software solution to ensure a high quality output (Software Development Lifecycle -Test phase).,K9;K11;K12;S4;S5;S6;S13;B3;B8;B9
+UK.D16,Deliver a suitably documented deployable solution to the customer for their use (Software Development Lifecycle -Deploy phase).,K1;K2;K3;K5;S2;S8;S9;S10;S15;B3
+UK.D17,"Support delivery of one or more software deployment phases, such as trials and final release, to ensure that software developer outcomes are deployed correctly.",K2;K5;K6;K8;S5;S6;S10;B1;B4;B7
+UK.D18,"Provide support during software trials and after final release to ensure that customers understand and can correctly apply the product, and risks are mitigated.",K2;K5;B4;B9
+UK.D19,Respond appropriately to given Service Level Agreements (SLAs) to ensure that time and resources invested in software development activity are allocated appropriately to deliver good customer service.,K1;K2;K3;K5;K6;K7;K8;S14;B1;B6;B8;B9
+UK.D20,"Apply suitable 'bug fix', appropriate to the severity and priority of the software development issue identified.",K12;S4;S7;S13;B6
+UK.D21,Practice continuous self learning to keep up to date with technological developments to enhance relevant skills and take responsibility for own professional development.,B1;B3;B8;B9

@@ -1,0 +1,24 @@
+{
+  "seed": 7,
+  "iterations": 1000,
+  "level": 0.7,
+  "aggregators": [
+    "weighted_mean",
+    "weighted_median",
+    "minimum",
+    "unweighted_mean"
+  ],
+  "properties_P1_P4_passed_for_all": true,
+  "states_with_two_or_more_contributions": 221,
+  "label_differs_from_weighted_mean": {
+    "weighted_median": 33,
+    "minimum": 26,
+    "unweighted_mean": 15
+  },
+  "label_differs_share": {
+    "weighted_median": 0.1493,
+    "minimum": 0.1176,
+    "unweighted_mean": 0.0679
+  },
+  "note": "Uniform synthetic scores; shares show sensitivity to the aggregator, not a real-data rate."
+}

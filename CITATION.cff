@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "An Evidence-Selection Model for Dynamic Student Competency Profiles over a Curriculum–Job Graph: code and data"
+authors:
+  - family-names: Turan
+    given-names: Sultan
+    affiliation: Astana IT University
+  - family-names: Akanova
+    given-names: Akerke
+    affiliation: Astana IT University
+version: 2.0.0
+date-released: 2026-12-07
+license: MIT
+type: software
+keywords:
+  - competency profile
+  - property graph
+  - learning analytics
+  - assessment evidence
